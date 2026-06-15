@@ -1,0 +1,118 @@
+*{
+margin: 0px;
+padding: 0px;
+box-sizing: border-box; /*Não soma o tamanho do com o padding*/
+}
+body{
+background: #525151;
+font-family: Roboto; /*importa do google e precisa colocar no html acima do link do estilo*/
+}
+#menu{
+  width: 100%;
+  height: 60px;
+  background: #333;
+  color: white;
+  }
+#menu li{
+  display:block;
+  margin-left: 20%;
+  margin-right: 20%;    
+  }
+#menu a{
+     float:left;
+     text-decoration:none; /*tira os sublinhado dos links*/
+     color: #0af;
+     text-transform: uppercase;
+     line-height: 60px;
+     height: 60px;
+     padding: 0px 10px; 
+   }
+#menu a:hover{ /* efeito cor mouse*/
+   background: #444;
+   }     
+#menu i{
+   height: 60px;
+   line-height: 60px;
+   } 
+
+#menu i.left{
+	float: left;
+	height: 60px;
+	line-height: 60px;
+	margin-right: 5px;
+	} 
+#menu i.right{
+	float: left;
+	height:60px;
+	line-height: 60px;
+	margin-left: 5px;
+	}
+.centro {
+    text-align: center;
+}
+
+.produto {
+    height: 350px;
+}
+h1 {
+   text-align: center;
+   margin-top: 30px;
+}
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.conteudo {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+hr {
+    height: 3px;
+    background-color: #0af;
+    border: none;
+    width: 80%;
+    margin: 20px auto;
+}
+h5{
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.tabela{
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    color: white;
+}
+
+.tabela th{
+    background-color: #0af;
+    color: white;
+    padding: 10px;
+}
+
+.tabela td{
+    border: 1px solid #0af;
+    padding: 10px;
+    text-align: center;
+}
+
+.tabela tr:hover{
+    background-color: #666;
+}
+
+.imgs img {
+    display: block;
+    margin: 20px auto;
+}
+.espaco{
+    margin-top: 270px;
+}
